@@ -1,6 +1,6 @@
 module github.com/alexhokl/unix-socket-test
 
-go 1.21
+go 1.27.5
 
 require github.com/gin-gonic/gin v1.9.0
 
