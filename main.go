@@ -27,7 +27,8 @@ func main() {
 	}
 
 	httpServer := &http.Server{
-		Handler: router,
+		Handler:           router,
+		ReadHeaderTimeout: 10 * time.Second,
 	}
 
 	go func() {
